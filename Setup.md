@@ -144,16 +144,49 @@ sudo apt-get install -y nodejs
 git clone https://github.com/bitwarden/clients.git
 ```
 
-
+進入專案
 ```
-```
-
-
-```
+cd ~/clients
 ```
 
-
+安裝相依套件(乾淨安裝)
 ```
+npm ci
 ```
 
+### web
 
+進入web
+```
+cd ~/clients/apps/web
+```
+
+建構並監控
+```
+npm run build:bit:watch
+```
+
+###browser
+
+進入browser
+```
+cd ~/clients/apps/browser
+```
+
+建構
+```
+npm run build
+```
+ps. 可使用「npm run build:watch」，監控文件的變更，並在檢測到更改時自動重新執行建構過程
+
+使用
+```
+建構完畢後，預測會產生build資料夾在當下目錄。
+~/clients/apps/browser/build
+使用有支援擴充功能的瀏覽器，這邊舉例Google Chrome，來載入並查看。
+1.進入擴充功能管理「chrome://extensions/」
+2.啟用「開發人員模式」
+3.載入未封裝項目
+4.開啟「~/clients/apps/browser/build」資料夾
+ps.如果有變更，要立即在chrome呈現的話，需要點擊一下「重整按鈕」，才會有你新建構的內容。
+```
