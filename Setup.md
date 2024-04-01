@@ -166,7 +166,7 @@ cd ~/clients/apps/web
 npm run build:bit:watch
 ```
 
-###browser
+### browser
 
 進入browser
 ```
@@ -189,4 +189,49 @@ ps. 可使用「npm run build:watch」，監控文件的變更，並在檢測到
 3.載入未封裝項目
 4.開啟「~/clients/apps/browser/build」資料夾
 ps.如果有變更，要立即在chrome呈現的話，需要點擊一下「重整按鈕」，才會有你新建構的內容。
+```
+
+### desktop
+額外工具：
+build-essential
+libsecret-1-dev
+libglib2.0-dev
+Rust
+```
+sudo apt update
+sudo apt install build-essential libsecret-1-dev libglib2.0-dev
+
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+進入desktop/desktop_native
+```
+cd ~/clients/apps/desktop/desktop_native
+```
+
+安裝環境
+```
+rustup target add x86_64-unknown-linux-musl
+```
+
+在當前終端機，設置環境變量
+```
+source "$HOME/.cargo/env"
+export PKG_CONFIG_ALL_STATIC=1
+export PKG_CONFIG_ALLOW_CROSS=1
+```
+
+建構
+```
+npm run build -- --target x86_64-unknown-linux-musl
+```
+
+回到desktop
+```
+cd ~/clients/apps/desktop/desktop_native
+```
+
+運行
+```
+npm run electron
 ```
