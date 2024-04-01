@@ -1,1 +1,1 @@
-Welcome to the bitwarden.clients wiki!
+* [Setup](https://github.com/Hunger-King/bitwarden.clients/wiki/Setup)
