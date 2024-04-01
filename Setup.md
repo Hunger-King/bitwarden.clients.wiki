@@ -73,6 +73,8 @@ docker compose up –build
 
 第一次執行需要等待些許時間初始化。
 
+## 建立翻譯設定檔
+
 ### 來源
 
 <b style="font-weight:normal;" id="docs-internal-guid-e7a06e61-7fff-cfad-3ae2-3e0c7af3c0b2"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
