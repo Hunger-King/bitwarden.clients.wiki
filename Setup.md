@@ -77,79 +77,83 @@ docker compose up –build
 
 ### 來源
 
-<b style="font-weight:normal;" id="docs-internal-guid-e7a06e61-7fff-cfad-3ae2-3e0c7af3c0b2"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
+<b style="font-weight:normal;" id="docs-internal-guid-d583407c-7fff-a904-57d1-ebf377162ed7"><div dir="ltr" style="margin-left:0pt;" align="left">
 來源 | https://github.com/bitwarden/clients
 -- | --
 分支(branch) | master
-版本 | 2023.12.0
 提交(commit) | cdb01ce8f70bfb7f1144ce0fcf89228027e06fde
-提交日期 | 2023/12/05
-同步日期 | 2023/12/06
+版本 | 2023.12.0
+日期 | 2023/12/05
 
 </div></b>
 
-### Weblate
+### Weblate 翻譯元件
 
-<b style="font-weight:normal;" id="docs-internal-guid-d6f4404e-7fff-7325-7ae5-418f5ad1757c"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | clients-browser
+browser
+<b style="font-weight:normal;" id="docs-internal-guid-da578342-7fff-3bab-1719-b00b2bbcacf2"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | clients-browser
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-儲存庫分支 | i18n-browser
-翻譯檔案格式 | WebExtension JSON 檔
-翻譯檔案遮罩 | apps/browser/src/_locales/*/messages.json
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-推送分支 | i18n-browser
-單語的基底語言檔 | apps/browser/src/_locales/en/messages.json
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh_TW)$
-
+檔案格式 | WebExtension JSON 檔
+檔案遮罩 | apps/browser/src/_locales/*/messages.json
+單語言的基底語言檔 | apps/browser/src/_locales/en/messages.json
+語言篩選 | ^(zh_TW)$
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-f89a0d38-7fff-a121-3b65-52c04522e2bd"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | clients-browser-store
+browser store
+<b style="font-weight:normal;" id="docs-internal-guid-c2edbe9d-7fff-8887-a339-f1e62db3e376"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | clients-browser-store
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-儲存庫分支 | i18n-browser-store
-翻譯檔案格式 | .NET 資源檔
-翻譯檔案遮罩 | apps/browser/store/locales/*/copy.resx
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-推送分支 | i18n-browser-store
-單語的基底語言檔 | apps/browser/store/locales/en/copy.resx
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh_TW)$
-
+檔案格式 | .NET 資源檔
+檔案遮罩 | apps/browser/store/locales/*/copy.resx
+單語言的基底語言檔 | apps/browser/store/locales/en/copy.resx
+語言篩選 | ^(zh_TW)$
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-165f9452-7fff-b78c-c254-898809bf3844"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | clients-desktop
+desktop
+<b style="font-weight:normal;" id="docs-internal-guid-473f1483-7fff-b63a-02b4-d9d17b9631c3"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | clients-desktop
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-儲存庫分支 | i18n-desktop
-翻譯檔案格式 | WebExtension JSON 檔
-翻譯檔案遮罩 | apps/desktop/src/locales/*/messages.json
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-推送分支 | i18n-desktop
-單語的基底語言檔 | apps/desktop/src/locales/en/messages.json
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh_TW)$
-
+檔案格式 | WebExtension JSON 檔
+檔案遮罩 | apps/desktop/src/locales/*/messages.json
+單語言的基底語言檔 | apps/desktop/src/locales/en/messages.json
+語言篩選 | ^(zh_TW)$
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-75b4397c-7fff-c922-fd21-09541123f6a0"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | clients-web
+web
+<b style="font-weight:normal;" id="docs-internal-guid-9c052481-7fff-cdb5-c30b-3e578fe24ab4"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | clients-web
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-儲存庫分支 | i18n-web
-翻譯檔案格式 | WebExtension JSON 檔
-翻譯檔案遮罩 | apps/web/src/locales/*/messages.json
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.clients.git
-推送分支 | i18n-web
-單語的基底語言檔 | apps/web/src/locales/en/messages.json
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh_TW)$
-
+檔案格式 | WebExtension JSON 檔
+檔案遮罩 | apps/web/src/locales/*/messages.json
+單語言的基底語言檔 | apps/web/src/locales/en/messages.json
+語言篩選 | ^(zh_TW)$
 </div></b>
+
+
+### 建立Demo測試
+環境：Ubuntu 22.04
+工具：NodeJS v18、NPM v9
+```
+curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+
+sudo apt-get install -y nodejs
+```
+
+下載專案
+```
+git clone https://github.com/bitwarden/clients.git
+```
+
+
+```
+```
+
+
+```
+```
+
+
+```
+```
+
+
